@@ -1,0 +1,123 @@
+order_id,order_date,customer_id,product_id,quantity,unit_price,discount_pct,status,city,sales_rep,notes
+O1001,2026-01-16,C016,P06,2,3299,0,Delivered,pune,Kunal,
+O1002,2026-03-18,C017,P02,1,2499,15,Cancelled,PUNE,Kunal,Regular customer
+O1003,2026-03-08,C011,P05,3,16999,0,Delivered,bangalore,Priya,Gift order
+O1004,2026-01-09,C005,P05,3,16999,0,Delivered,MUMBAI,Aman,Call before delivery
+O1005,2026-01-18,C003,P05,,16999,0,Delivered,Bengaluru,Tara,
+O1006,2026-01-19,C015,P05,4,,0,Delivered,Chennai,Aman,
+O1007,2026-01-29,C001,P06,1,3299,0,Shipped,,Kunal,Gift order
+O1008,2026-02-25,,P05,3,16999,0,Delivered,Pune,Priya,Call before delivery
+O1009,2026-02-07,C007,P05,2,16999,5,Delivered,Hyderabad,Tara,Call before delivery
+O1010,2026-03-19,C001,P07,3 units,7499,0,Delivered,Pune,Kunal,
+O1011,2026-03-30,C008,P01,-2,799,5,Delivered,Chennai,Kunal,Regular customer
+O1012,2026-02-16,C008,P07,60,7499,0,Delivered,Chennai,Tara,
+O1013,2026-01-03,C005,P03,1,1899,10%,Delivered,Pune,Aman,New customer
+O1014,2026-03-25,C001,P05,2,16999,,Cancelled,Pune,Aman,
+O1015,2026-01-17,C004,P10,3,6499,120%,Delivered,Delhi,Tara,Regular customer
+O1016,2026-03-10,C017,P02,3,"₹2,499",0,Delivered,Mumbai,Kunal,Call before delivery
+O1017,2026-03-10,C003,P01,2,not available,10,Delivered,Bengaluru,Priya,Gift order
+O1018,2026-02-20,C012,P03,1,120000,0,Delivered,Delhi,Kunal,New customer
+O1019,18/01/2026,C017,P02,2,2499,5,Cancelled,Mumbai,Tara,Call before delivery
+O1020,"Jan 27, 2026",C006,P03,3,1899,10,Delivered,Mumbai,Priya,Regular customer
+O1021,31/02/2026,C004,P06,3,3299,10,Delivered,Delhi,Kunal,
+O1022,,C013,P08,3,3999,0,Delivered,Pune,Aman,New customer
+O1023,2026-02-01,C001,P10,1,6499,0,delivered,Pune,Tara,New customer
+O1024,2026-02-02,C005,P09,2,69999,0,DELIVERED,Pune,Aman,New customer
+O1025,2026-03-12,C005,P04,1,1499,5,Cancel,Pune,Priya,Regular customer
+O1026,2026-01-24,C005,P07,1,7499,15,Delivered,Pune,Aman,Need CALL ASAP!!!
+O1027,2026-02-11,C013,P02,1,2499,0,Returned,Pune,Kunal,Gift   order
+O1028,2026-01-26,C002,P08,3,3999,0,Shipped,Bengaluru,Priya,
+O1029,2026-03-17,C005,P10,1," 1,899 ",0,Shipped,Pune,Priya,New customer
+O1030,2026-02-18,C012,P03,2,1899,0,Delivered,Delhi,Priya,Regular customer
+O1031,2026-02-14,C001,P09,1,69999,0,Delivered,Pune,Kunal,
+O1032,2026-03-19,C012,P02,3,2499,5,Delivered,Delhi,Kunal,New customer
+O1033,2026-03-21,C016,P08,1,3999,0,Delivered,Bengaluru,Kunal,Call before delivery
+O1034,2026-02-02,C001,P03,4,1899,0,Delivered,Pune,Aman,Call before delivery
+O1035,2026-02-13,C012,P06,2,3299,0,Delivered,Delhi,Priya,Regular customer
+O1036,2026-01-28,C018,P05,1,16999,0,Cancelled,Delhi,Tara,Regular customer
+O1037,2026-02-13,C012,P03,1,1899,5,Delivered,Delhi,Kunal,Regular customer
+O1038,2026-03-18,C014,P10,2,6499,0,Delivered,Hyderabad,Tara,Regular customer
+O1039,2026-01-07,C006,P01,1,799,15,Delivered,Mumbai,Priya,New customer
+O1040,2026-03-20,C017,P06,2,3299,10,Returned,Mumbai,Kunal,Regular customer
+O1041,2026-03-29,C002,P05,2,16999,5,Delivered,Mumbai,Tara,New customer
+O1042,2026-03-20,C010,P01,2,799,0,Cancelled,Bengaluru,Tara,
+O1043,2026-03-07,C014,P04,2,1499,0,Delivered,Hyderabad,Tara,Gift order
+O1044,2026-03-22,C008,P07,1,7499,5,Cancelled,Chennai,Priya,
+O1045,2026-03-08,C015,P10,2,6499,5,Delivered,Chennai,Aman,Call before delivery
+O1046,2026-01-14,C017,P04,2,1499,0,Delivered,Mumbai,Kunal,Regular customer
+O1047,2026-03-04,C011,P07,1,7499,0,Delivered,Mumbai,Aman,New customer
+O1048,2026-02-20,C006,P05,2,16999,0,Delivered,Mumbai,Aman,
+O1049,2026-02-15,C018,P08,4,3999,0,Delivered,Delhi,Kunal,Regular customer
+O1050,2026-02-02,C002,P01,3,799,0,Shipped,Mumbai,Tara,Regular customer
+O1051,2026-03-08,C002,P03,2,1899,10,Shipped,Mumbai,Tara,Gift order
+O1052,2026-02-19,C016,P04,3,1499,0,Cancelled,Bengaluru,Kunal,Regular customer
+O1053,2026-03-27,C016,P10,4,6499,10,Delivered,Bengaluru,Priya,Regular customer
+O1054,2026-03-11,C014,P05,1,16999,0,Shipped,Hyderabad,Kunal,New customer
+O1055,2026-03-06,C015,P01,2,799,0,Delivered,Chennai,Aman,Gift order
+O1056,2026-01-28,C009,P03,3,1899,0,Shipped,Pune,Kunal,
+O1057,2026-03-25,C008,P03,4,1899,0,Returned,Chennai,Tara,New customer
+O1058,2026-03-26,C007,P01,2,799,15,Delivered,Hyderabad,Tara,
+O1059,2026-02-01,C004,P02,3,2499,0,Delivered,Delhi,Priya,Regular customer
+O1060,2026-02-09,C001,P04,1,1499,10,Delivered,Pune,Aman,New customer
+O1061,2026-03-09,C011,P03,2,1899,0,Delivered,Mumbai,Priya,
+O1062,2026-02-18,C006,P08,2,3999,0,Delivered,Mumbai,Kunal,Call before delivery
+O1063,2026-01-04,C017,P01,3,799,0,Shipped,Mumbai,Aman,New customer
+O1064,2026-02-05,C014,P02,4,2499,5,Delivered,Hyderabad,Tara,New customer
+O1065,2026-03-09,C017,P05,1,16999,0,Delivered,Mumbai,Tara,Regular customer
+O1066,2026-03-21,C012,P07,1,7499,0,Delivered,Delhi,Aman,
+O1067,2026-03-20,C004,P05,1,16999,0,Cancelled,Delhi,Aman,New customer
+O1068,2026-01-01,C003,P07,2,7499,0,Shipped,Bengaluru,Aman,Regular customer
+O1069,2026-03-14,C012,P05,1,16999,0,Shipped,Delhi,Tara,New customer
+O1070,2026-02-01,C011,P05,1,16999,0,Delivered,Mumbai,Tara,Gift order
+O1071,2026-01-12,C009,P09,3,69999,0,Delivered,Pune,Aman,
+O1072,2026-01-03,C011,P09,1,69999,0,Delivered,Mumbai,Kunal,
+O1073,2026-01-01,C012,P04,2,1499,5,Delivered,Delhi,Tara,
+O1074,2026-01-14,C006,P08,4,3999,0,Cancelled,Mumbai,Tara,Gift order
+O1075,2026-02-05,C004,P02,2,2499,0,Returned,Delhi,Priya,New customer
+O1076,2026-01-01,C009,P08,2,3999,0,Shipped,Pune,Priya,
+O1077,2026-03-15,C018,P07,2,7499,0,Delivered,Delhi,Aman,New customer
+O1078,2026-02-21,C016,P02,1,2499,0,Delivered,Bengaluru,Tara,Call before delivery
+O1079,2026-01-10,C002,P04,3,1499,0,Delivered,Mumbai,Aman,
+O1080,2026-03-08,C004,P05,2,16999,0,Delivered,Delhi,Tara,New customer
+O1081,2026-03-05,C008,P09,4,69999,0,Delivered,Chennai,Aman,
+O1082,2026-01-27,C018,P10,4,6499,5,Cancelled,Delhi,Aman,New customer
+O1083,2026-03-28,C013,P07,1,7499,0,Delivered,Pune,Aman,
+O1084,2026-01-30,C011,P05,3,16999,0,Shipped,Mumbai,Tara,Regular customer
+O1085,2026-01-17,C003,P03,2,1899,10,Cancelled,Bengaluru,Priya,New customer
+O1086,2026-01-07,C008,P08,4,3999,0,Delivered,Chennai,Kunal,Regular customer
+O1087,2026-02-15,C009,P09,2,69999,0,Shipped,Pune,Kunal,Call before delivery
+O1088,2026-03-19,C009,P10,3,6499,10,Shipped,Pune,Kunal,
+O1089,2026-02-26,C015,P05,1,16999,0,Delivered,Chennai,Tara,New customer
+O1090,2026-01-24,C004,P06,1,3299,0,Delivered,Delhi,Kunal,Call before delivery
+O1091,2026-02-22,C001,P01,4,799,0,Delivered,Pune,Tara,Regular customer
+O1092,2026-01-08,C011,P10,1,6499,0,Shipped,Mumbai,Priya,Call before delivery
+O1093,2026-03-24,C005,P01,2,799,5,Delivered,Pune,Priya,Call before delivery
+O1094,2026-02-08,C015,P05,1,16999,0,Delivered,Chennai,Tara,
+O1095,2026-01-09,C017,P07,3,7499,10,Delivered,Mumbai,Kunal,Regular customer
+O1096,2026-03-05,C015,P03,3,1899,10,Cancelled,Chennai,Priya,Regular customer
+O1097,2026-03-07,C011,P07,1,7499,5,Returned,Mumbai,Kunal,Call before delivery
+O1098,2026-03-21,C005,P05,2,16999,15,Cancelled,Pune,Tara,
+O1099,2026-03-04,C001,P02,1,2499,10,Delivered,Pune,Tara,Gift order
+O1100,2026-01-07,C002,P02,4,2499,0,Shipped,Mumbai,Kunal,New customer
+O1101,2026-03-15,C002,P09,2,69999,0,Cancelled,Mumbai,Tara,Gift order
+O1102,2026-01-02,C017,P09,4,69999,0,Delivered,Mumbai,Tara,Regular customer
+O1103,2026-01-27,C002,P10,1,6499,0,Cancelled,Mumbai,Aman,
+O1104,2026-02-28,C006,P10,3,6499,0,Delivered,Mumbai,Tara,New customer
+O1105,2026-02-02,C009,P03,1,1899,0,Delivered,Pune,Tara,Regular customer
+O1106,2026-02-15,C014,P05,3,16999,10,Delivered,Hyderabad,Kunal,Regular customer
+O1107,2026-03-23,C008,P01,2,799,5,Delivered,Chennai,Aman,
+O1108,2026-03-04,C016,P07,3,7499,5,Delivered,Bengaluru,Kunal,New customer
+O1109,2026-03-26,C017,P04,1,1499,0,Delivered,Mumbai,Tara,Regular customer
+O1110,2026-03-01,C010,P03,5,1899,0,Cancelled,Bengaluru,Priya,New customer
+O1111,2026-02-14,C002,P07,3,7499,5,Delivered,Mumbai,Kunal,
+O1112,2026-02-01,C012,P10,3,6499,10,Returned,Delhi,Tara,
+O1113,2026-02-24,C002,P05,2,16999,0,Delivered,Mumbai,Aman,New customer
+O1114,2026-01-09,C003,P04,3,1499,15,Delivered,Bengaluru,Aman,
+O1115,2026-02-03,C006,P07,1,7499,0,Delivered,Mumbai,Tara,
+O1116,2026-02-07,C003,P05,3,16999,0,Cancelled,Bengaluru,Tara,Gift order
+O1117,2026-01-07,C012,P01,3,799,10,Cancelled,Delhi,Priya,
+O1118,2026-01-27,C017,P09,2,69999,15,Delivered,Mumbai,Kunal,Gift order
+O1119,2026-03-25,C009,P01,2,799,10,Shipped,Pune,Kunal,Regular customer
+O1120,2026-02-10,C009,P02,3,2499,0,Shipped,Pune,Kunal,
+O1030,2026-02-18,C012,P03,2,1899,0,Delivered,Delhi,Priya,Regular customer
+O1031,2026-02-14,C001,P09,9,69999,0,Delivered,Pune,Kunal,
